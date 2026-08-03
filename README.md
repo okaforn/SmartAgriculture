@@ -23,7 +23,7 @@ This notebook implements a leakage-free machine learning framework for multi-hor
 - **Outlier Removal**: Extreme temperature outliers (temperatures > 70) are removed from the `df_complete` dataset to prevent skewing analysis.
 - **Post-Outlier Statistics**: Descriptive statistics are re-calculated after outlier removal to show the effect of this cleaning step.
 -
--     ### 5. Dataset Preparation for Modeling
+ ### 5. Dataset Preparation for Modeling
 - **Original vs. Reconstructed Datasets**: Two main datasets are prepared for comparative modeling:
     - `df_reconstructed`: The `df_complete` dataset, which includes the imputed and cleaned data.
     - `df_non_reconstructed`: The original `df` DataFrame before extensive imputation, used to represent data without reconstruction.
