@@ -1,7 +1,7 @@
 # SmartAgriculture
-## Notebook Summary: Environmental Metrics for Optimized Cassava Farming
+## Summary: An IoT Edge Computing and Machine Learning Framework for Multi-horizon Soil Moisture Forecasting Using Leakage-free Reconstructed Sensor Data in Smart Cassava Farming
 
-This notebook performs an in-depth analysis of environmental sensor data relevant to cassava farming, with the ultimate goal of building predictive models for 'Moisture' levels. The analysis focuses on data loading, preprocessing, handling missing values, feature engineering, and comparing various machine learning models against a persistence baseline, with a special emphasis on the impact of data reconstruction on model performance.
+This notebook performs an in-depth analysis of environmental sensor data relevant to cassava farming, with the ultimate goal of building predictive models for 'Moisture' levels. The analysis focuses on  handling missing data gap, feature engineering, and comparing various machine learning models against a persistence baseline, with a special emphasis on the impact of data reconstruction on model performance.
 
 ### 1. Data Loading and Initial Preprocessing
 - **Multiple CSV Files**: The notebook begins by loading environmental sensor data from numerous CSV files, combining them into a single DataFrame.
